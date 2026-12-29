@@ -4,13 +4,13 @@
 
 **"The Savage Multi-Roast Machine for Tech & Startups"**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-ff5500?style=for-the-badge&logo=github)](https://harshit.buzz/RoastHub/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-ff5500?style=for-the-badge&logo=github)](https://roasthub.harshit.buzz)
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber?style=for-the-badge)](./LICENSE)
-[![Zero Backend](https://img.shields.io/badge/Backend-%240%2Fmo%20Client--Side-green?style=for-the-badge)](https://harshit.buzz/RoastHub/)
+[![Zero Backend](https://img.shields.io/badge/Backend-%240%2Fmo%20Client--Side-green?style=for-the-badge)](https://roasthub.harshit.buzz)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![React 18](https://img.shields.io/badge/React-18.3-61dafb?style=for-the-badge&logo=react)](https://react.dev/)
 
-[**Explore Live App**](https://harshit.buzz/RoastHub/) • [**Report a Bug**](https://github.com/1997agarwal/RoastHub/issues) • [**Request Features**](https://github.com/1997agarwal/RoastHub/issues)
+[**Explore Live App**](https://roasthub.harshit.buzz) • [**Report a Bug**](https://github.com/1997agarwal/RoastHub/issues) • [**Request Features**](https://github.com/1997agarwal/RoastHub/issues)
 
 </div>
 

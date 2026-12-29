@@ -1,7 +1,7 @@
 import { toPng } from 'html-to-image';
 import { RoastOutput } from '../types';
 
-export const APP_URL = 'https://harshit.buzz/RoastHub/';
+export const APP_URL = 'https://roasthub.harshit.buzz/';
 
 // 1. Download Receipt Card as PNG
 export async function downloadReceiptImage(

@@ -30,7 +30,7 @@
   "bugs": {
     "url": "https://github.com/1997agarwal/RoastHub/issues"
   },
-  "homepage": "https://harshit.buzz/RoastHub",
+  "homepage": "https://roasthub.harshit.buzz",
   "dependencies": {
     "canvas-confetti": "^1.9.4",
     "clsx": "^2.1.1",
