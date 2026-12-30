@@ -14,6 +14,10 @@
 
 </div>
 
+<p align="center">
+  <img src="./docs/screenshots/preview.png" alt="RoastHub live app preview" width="880" />
+</p>
+
 ---
 
 ## 🌟 What is RoastHub?
