@@ -39,7 +39,7 @@ describe('receiptExporter - Social Intents & Formatting', () => {
   it('generates a valid Reddit Intent URL', () => {
     const url = generateRedditIntentUrl(samplePitchRoast);
     expect(url).toContain('https://reddit.com/submit?');
-    expect(url).toContain('RoastHub');
+    expect(url).toContain('roasthub.harshit.buzz');
   });
 
   it('formats clean plain text suitable for clipboard pasting', () => {
